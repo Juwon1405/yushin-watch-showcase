@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+secrets/
+tmp/
+

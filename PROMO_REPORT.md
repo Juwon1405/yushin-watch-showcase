@@ -36,6 +36,14 @@ It tries to answer:
 - Does the image evidence support the recommendation?
 - Should a human review this now?
 
+## Modal-level Proof Points
+
+| Live modal | What it shows | Why it matters |
+| --- | --- | --- |
+| Recommendation thesis | Buy-now price, fair-value reference, margin, ref mismatch handling, condition, authenticity, photos, comparison links, and the selling-strategy entry point. | A buyer can understand why a listing is worth review before opening the marketplace. |
+| Model / reference intelligence | Sold samples, median value, catalog context, counterfeit-risk notes, representative refs, residual signal, and recent alerts. | The monitor behaves like a watch research cockpit, not a keyword scraper. |
+| Fair-value calculation | The sample set and IQR-style valuation logic behind the fair-value estimate. | The recommendation is backed by inspectable market evidence instead of a black-box score. |
+
 ## Public Dashboard Links
 
 - [Dashboard](https://yushin.watch)
@@ -70,4 +78,3 @@ For architecture questions, collaboration, or future beta interest:
 **[juwon1405.jp@gmail.com](mailto:juwon1405.jp@gmail.com)**
 
 Nothing in this brief is financial advice or a resale-profit guarantee.
-

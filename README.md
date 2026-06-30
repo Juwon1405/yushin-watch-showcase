@@ -76,6 +76,28 @@ The system combines market evidence and AI-assisted inspection.
 
 ![Guide](assets/live-guide.png)
 
+## Deep-dive Modal Previews
+
+These captures are taken from the live dashboard and show the decision surface behind the top-level cards.
+
+### Recommendation & Resale Thesis
+
+![Recommendation thesis modal](assets/modal-recommendation-thesis.png)
+
+One recommendation view combines buy-now price, fair-value reference, estimated margin, reference-mismatch handling, condition grade, authenticity score, listing photos, external comparison links, and the selling-strategy entry point.
+
+### Model / Reference Intelligence
+
+![Model reference modal](assets/modal-model-reference.png)
+
+The model view turns a brand or reference into research context: sold samples, fair-value median, catalog notes, counterfeit-risk hints, representative references, residual signal, and recent alert history.
+
+### Fair-value Calculation
+
+![Fair-value modal](assets/modal-fair-value.png)
+
+The valuation modal explains why the system considers a listing underpriced. It is designed to reduce blind trust in a single margin number and make the evidence inspectable.
+
 ## Future Direction
 
 If the private monitor proves useful over a longer verified runway, the likely product direction is an authenticated service:
@@ -92,4 +114,3 @@ If the private monitor proves useful over a longer verified runway, the likely p
 If you collect watches, resell watches, build market-intelligence systems, or just want to know how this was built, email **[juwon1405.jp@gmail.com](mailto:juwon1405.jp@gmail.com)**.
 
 This is not financial advice, a purchase recommendation, or a resale-profit guarantee.
-
